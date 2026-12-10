@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Development — International Sales Kit & Salesman Script</title>
+<meta name="description" content="Premium websites for local businesses worldwide. Packages from $499. Full salesman script, pricing and objection handling.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0b0e14;--card:#131824;--card2:#171e2e;--gold:#e8b33c;--gold2:#f5cd63;--text:#eef1f6;--muted:#9aa6b8;--line:#232c40;--green:#25d366}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;line-height:1.65}
+a{color:var(--gold2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(11,14,20,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.4px}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
+.navlinks a{color:var(--muted);text-decoration:none}
+.navlinks a:hover{color:var(--gold2)}
+.hero{padding:64px 0 48px;text-align:center;background:radial-gradient(700px 320px at 50% -60px,rgba(232,179,60,.16),transparent)}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:5px 14px;font-size:.82rem;margin-bottom:18px}
+.hero h1{font-size:2.5rem;line-height:1.15;margin-bottom:14px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{color:var(--muted);max-width:680px;margin:0 auto 26px;font-size:1.06rem}
+.btn{display:inline-block;background:var(--gold);color:#141414;font-weight:700;padding:13px 26px;border-radius:10px;text-decoration:none;margin:4px}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+section{padding:52px 0}
+h2{font-size:1.8rem;margin-bottom:8px}
+h2 span{color:var(--gold)}
+.sub{color:var(--muted);margin-bottom:28px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.card.pop{border-color:var(--gold);background:var(--card2);position:relative}
+.pop-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#141414;font-size:.75rem;font-weight:800;padding:4px 14px;border-radius:999px;white-space:nowrap}
+.price{font-size:2.3rem;font-weight:800;margin:8px 0 2px}
+.price small{font-size:.95rem;color:var(--muted);font-weight:400}
+.card h3{font-size:1.2rem}
+.card p.who{color:var(--muted);font-size:.93rem;margin-bottom:14px}
+.card ul{list-style:none}
+.card li{padding:6px 0 6px 26px;position:relative;color:#d6dce7;font-size:.96rem}
+.card li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:.97rem}
+th{background:var(--card2);color:var(--gold2)}
+tr:last-child td{border-bottom:none}
+.script{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:20px}
+.script h3{color:var(--gold2);margin-bottom:6px;font-size:1.12rem}
+.script .when{color:var(--muted);font-size:.88rem;margin-bottom:12px}
+.say{background:#0d1119;border-left:3px solid var(--gold);border-radius:8px;padding:16px 18px;font-size:1rem;color:#e8ecf3;white-space:pre-wrap}
+.copybtn{margin-top:12px;background:var(--card2);color:var(--gold2);border:1px solid var(--line);padding:8px 16px;border-radius:8px;cursor:pointer;font-size:.88rem}
+.copybtn:hover{border-color:var(--gold)}
+.obj{margin-bottom:14px}
+.obj b{color:var(--gold2)}
+.note{background:rgba(232,179,60,.08);border:1px solid rgba(232,179,60,.4);border-radius:12px;padding:18px 20px;color:#e8e2cf}
+.rules{display:flex;flex-wrap:wrap;gap:10px}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-size:.92rem;color:#d6dce7}
+.rules .pill b{color:var(--gold2)}
+.rules2 li{margin-bottom:8px;color:#d6dce7}
+ol.rules{padding-left:22px}
+ol.rules li{margin-bottom:10px;color:#d6dce7}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:640px){.hero h1{font-size:1.9rem}.price{font-size:1.9rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="logo">WEB<span>FORGE</span> — Sales Kit</div>
+<div class="navlinks">
+<a href="#packages">Packages</a><a href="#addons">Add-ons</a><a href="#script">Sales Script</a><a href="#objections">Objections</a><a href="#rules">Rules</a>
+</div></div></header>
+
+<div class="hero"><div class="wrap">
+<div class="badge">INTERNATIONAL · UK + UAE FIRST · PRICES IN USD</div>
+<h1>Premium Websites for Local Businesses.<br><em>From $499. Live in 7–10 Days.</em></h1>
+<p>Agencies charge $2,500–$7,500 and take 4–8 weeks. We deliver the same premium quality — mobile-first, built to bring WhatsApp &amp; call enquiries — in days, not months.</p>
+<a class="btn" href="https://asifali140721.github.io/toyota-ravi-motors/" target="_blank" rel="noopener">▶ See Our Live Demo Website</a>
+<a class="btn ghost" href="#script">Open Salesman Script ↓</a>
+</div></div>
+
+<section id="packages"><div class="wrap">
+<h2>Our <span>Packages</span></h2>
+<p class="sub">One-time prices. 50% to start, 50% only on launch day. Domain &amp; website are 100% the client's property. Payment: PayPal / Wise / bank transfer.</p>
+<div class="grid">
+<div class="card"><h3>STARTER</h3><div class="price">$499 <small>one-time</small></div>
+<p class="who">For a business that needs a professional online presence.</p>
+<ul><li>5 pages: Home, About, Services, Gallery, Contact</li><li>Premium mobile-first design</li><li>WhatsApp chat button + click-to-call</li><li>Google Map + opening hours</li><li>Enquiry form to email / WhatsApp</li><li>Basic SEO — found by business name + area</li><li>Delivery: 5–7 days · 1 revision round</li></ul></div>
+
+<div class="card pop"><div class="pop-tag">⭐ MOST POPULAR</div><h3>BUSINESS</h3><div class="price">$999 <small>one-time</small></div>
+<p class="who">For businesses that want enquiries &amp; bookings from Google.</p>
+<ul><li>Everything in Starter, plus:</li><li>Up to 10 pages</li><li>Detail page for every service / product</li><li>Online booking / appointment form</li><li>Google Business Profile setup (Maps listing)</li><li>Advanced SEO + Search Console setup</li><li>Gallery + video section, 90+ mobile speed target</li><li>Delivery: 7–10 days · 2 revision rounds</li></ul></div>
+
+<div class="card"><h3>PREMIUM / E-COMMERCE</h3><div class="price">$1,999+ <small>one-time</small></div>
+<p class="who">For businesses that want to sell online.</p>
+<ul><li>Everything in Business, plus:</li><li>Online store: products, prices, cart, checkout</li><li>Card / PayPal payments</li><li>Order alerts on WhatsApp + email</li><li>Offer banners the owner can update</li><li>Delivery: 14–21 days</li><li>1 month free support</li></ul></div>
+</div></div></section>
+
+<section id="addons" style="padding-top:0"><div class="wrap">
+<h2>Add-<span>Ons</span></h2>
+<p class="sub">Extra revenue on every sale — offer these after the main package is agreed.</p>
+<table>
+<tr><th>Add-on</th><th>Price</th></tr>
+<tr><td>Care Plan — updates, backup, small changes</td><td><b>$49/month</b></td></tr>
+<tr><td>SmartReply AI Chatbot — WhatsApp auto-reply 24/7</td><td><b>$99–$349/month</b> + setup</td></tr>
+<tr><td>Logo + brand kit</td><td><b>$149</b></td></tr>
+<tr><td>Website copywriting — we write all the text</td><td><b>$199</b></td></tr>
+<tr><td>Extra page</td><td><b>$79 / page</b></td></tr>
+<tr><td>Second language (e.g. Arabic for UAE)</td><td><b>+$249</b></td></tr>
+</table>
+<p class="sub" style="margin-top:22px"><b style="color:var(--gold2)">Who to pitch:</b> dental &amp; aesthetic clinics · salons &amp; barbers · restaurants · physio / chiro · vets &amp; groomers · car detailing · driving schools · real estate · home services · boutiques — single-location, owner-run, with a visible pain signal (no website, broken mobile site, no WhatsApp button, no booking).</p>
+</div></section>
+
+<section id="script" style="padding-top:0"><div class="wrap">
+<h2>Salesman <span>Script</span></h2>
+<p class="sub">Word-for-word. Replace everything in [brackets]. Demo first, price second — always.</p>
+
+<div class="script"><h3>1 · Phone Opener — 30 seconds</h3><div class="when">Cold call to the business owner</div>
+<div class="say" id="s1">"Hi, is that [Owner name]? My name's [Name], I build websites for [clinics / salons / restaurants] in [city]. I'll be quick — we recently built a complete website for a car dealership, it's live, I can send you the link. I had a look at your business online — you're doing great on Instagram, but when someone Googles '[service] in [area]', you don't come up, and that's exactly the customer who's ready to book. Can I send you the demo link on WhatsApp and you tell me honestly what you think?"</div>
+<button class="copybtn" onclick="cp('s1',this)">Copy script</button></div>
+
+<div class="script"><h3>2 · WhatsApp — First Message</h3><div class="when">If you can't reach them by call, or right after a short call</div>
+<div class="say" id="s2">Hi [Name], this is [Your name]. We build premium websites for local businesses — here's a live one we recently delivered: https://asifali140721.github.io/toyota-ravi-motors/
+
+I can build the same for [Business Name] — mobile-first, with a WhatsApp enquiry button and online booking. Packages start at $499 (one-time, no monthly fee).
+
+Want me to make a free homepage demo with your business name and photos? No commitment — if you don't like it, we stop there.</div>
+<button class="copybtn" onclick="cp('s2',this)">Copy script</button></div>
+
+<div class="script"><h3>3 · Email — First Touch</h3><div class="when">Subject: Quick question about [Business Name]'s website</div>
+<div class="say" id="s3">Hi [Name],
+
+I found [Business Name] on Google — [one genuine compliment: rating / reviews / a service]. I noticed you don't have a website yet (only Instagram), so customers searching "[service] in [area]" on Google can't find or book you.
+
+We build websites for businesses like yours — here's a live example we delivered recently: https://asifali140721.github.io/toyota-ravi-motors/
+
+Packages start at $499 one-time, live in 7–10 days, with WhatsApp enquiries built in. Happy to make a free homepage demo for [Business Name] so you can judge the quality first.
+
+Worth a look?
+[Name]</div>
+<button class="copybtn" onclick="cp('s3',this)">Copy script</button></div>
+
+<div class="script"><h3>4 · Instagram DM</h3><div class="when">For businesses active on Instagram with no website link</div>
+<div class="say" id="s4">Hi! Love what you're doing at [Business] 👏 Quick one — we build websites for [niche] businesses (live example: https://asifali140721.github.io/toyota-ravi-motors/). Would a free homepage demo for your business be useful? No cost, no commitment.</div>
+<button class="copybtn" onclick="cp('s4',this)">Copy script</button></div>
+
+<div class="script"><h3>5 · Discovery — The 4 Questions</h3><div class="when">Ask these, then LISTEN. Repeat their own pain back in the pitch.</div>
+<div class="say" id="s5">1. "Where do most of your customers find you right now — Instagram, Google, or word of mouth?"
+2. "If someone wants to book at 10pm, how do they do it today?"
+3. "Have you seen a competitor's website you liked?"
+4. "If the website brought you even 5–10 extra customers a month, what would that be worth to the business?"</div>
+<button class="copybtn" onclick="cp('s5',this)">Copy script</button></div>
+
+<div class="script"><h3>6 · The Pitch — After Showing the Demo</h3><div class="when">Lead with the Business package</div>
+<div class="say" id="s6">"So for [Business Name], I'd recommend the Business package — $999 one-time. You get up to 10 pages, a page for each of your services, online booking, and a verified Google Maps listing — so when people search '[service] near me', you actually show up. It's 50% to start, 50% only when we launch, and the domain and website are fully yours. We'd be live in 7–10 days."</div>
+<button class="copybtn" onclick="cp('s6',this)">Copy script</button></div>
+
+<div class="script"><h3>7 · Closing</h3><div class="when">When they say yes / show strong interest</div>
+<div class="say" id="s7">"Great — let's start with the Business package. I only need three things from you: your logo (if you don't have one, we can make it), a few photos, and your services &amp; prices list. The deposit is $499.50 via PayPal / Wise / bank — whatever's easiest. You'll see the demo first, and we're live in 7–10 days."</div>
+<button class="copybtn" onclick="cp('s7',this)">Copy script</button></div>
+
+<div class="script"><h3>8 · Follow-Up — Day 2 (no reply)</h3><div class="when">WhatsApp</div>
+<div class="say" id="s8">Hi [Name], just floating this back up — your free homepage demo for [Business Name] is ready to make. Shall I send it over? Takes 1 minute to look at.</div>
+<button class="copybtn" onclick="cp('s8',this)">Copy script</button></div>
+
+<div class="script"><h3>9 · Follow-Up — Day 5 (last one)</h3><div class="when">Then stop. Max 3 follow-ups per lead, ever.</div>
+<div class="say" id="s9">Hi [Name], I'll close your file for now so I don't keep messaging. If a website is ever on your list, your demo offer and the $499 starting price are saved under your name. Thanks for your time!</div>
+<button class="copybtn" onclick="cp('s9',this)">Copy script</button></div>
+</div></section>
+
+<section id="objections" style="padding-top:0"><div class="wrap">
+<h2>Objection <span>Handling</span></h2>
+<p class="sub">The 6 answers every salesman must know by heart.</p>
+<div class="script obj"><b>"Too expensive."</b><div class="say">"I understand. A single ad run can cost $300+ and it's gone in a day. This is a one-time $999 for something that works for you 24/7, for years — and it's split into two payments."</div></div>
+<div class="script obj"><b>"Instagram is enough for us."</b><div class="say">"Instagram works for people who already know you. Google is where NEW customers search when they're ready to spend. The website doesn't replace Instagram — it feeds it, and catches the customers Instagram can't."</div></div>
+<div class="script obj"><b>"I need to think about it."</b><div class="say">"Of course. Let me make it easy — I'll build a free homepage demo with your name and photos, you look at it with zero commitment, and then decide. Fair?"</div></div>
+<div class="script obj"><b>"We already have a website."</b><div class="say">"Let me open it on my phone right now — if it loads in 3 seconds and I can tap to WhatsApp you, you're all set. If not, you're losing enquiries every day and we can fix exactly that."</div></div>
+<div class="script obj"><b>"Someone cheaper / my nephew can do it."</b><div class="say">"They probably can build a site. What we deliver is design + Google SEO + speed + a WhatsApp enquiry system, live in 7–10 days, with support after launch. The question is whether the site just exists — or actually brings customers."</div></div>
+<div class="script obj"><b>"Not right now."</b><div class="say">"No problem. Shall I lock today's price and check back in [month]? The free demo offer stays open either way."</div></div>
+</div></section>
+
+<section id="rules" style="padding-top:0"><div class="wrap">
+<h2>Salesman <span>Rules</span></h2>
+<ol class="rules">
+<li><b>Daily target:</b> 20 outreach messages (WhatsApp / email / DM) OR 5 calls.</li>
+<li><b>Demo first, price second.</b> Always lead with the live demo link.</li>
+<li><b>Log every lead:</b> business, owner, contact, date, status (Interested / Demo sent / Thinking / No). Report every evening.</li>
+<li><b>"Thinking" is not a no</b> — convert it to the free demo. Follow up Day 2 and Day 5, then stop.</li>
+<li><b>Never promise</b> "#1 on Google" or guaranteed customers. Promise: professional presence + found on Google + easy enquiries.</li>
+<li><b>No work starts without the 50% deposit</b> — say it on day one, politely.</li>
+<li><b>Every website client is a future chatbot client</b> — after launch, offer SmartReply ($99–$349/month).</li>
+</ol>
+<div class="note" style="margin-top:24px"><b>Remember:</b> You are not selling "a website". You are selling the customers the business is losing every day on Google. Show the demo, name their pain in their own words, offer the free demo — and let the work close the deal.</div>
+</div></section>
+
+<footer><div class="wrap">Website Development Service — International Sales Kit · Demo: <a href="https://asifali140721.github.io/toyota-ravi-motors/" target="_blank" rel="noopener">Toyota Ravi Motors (live)</a> · Packages from $499 · 50% to start, 50% on launch</div></footer>
+
+<script>
+function cp(id,btn){var t=document.getElementById(id).innerText;navigator.clipboard.writeText(t).then(function(){var o=btn.innerText;btn.innerText='✓ Copied';setTimeout(function(){btn.innerText=o},1500)});}
+</script>
+</body>
+</html>
